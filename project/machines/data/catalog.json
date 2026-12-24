@@ -140,13 +140,13 @@
           "versions": [
             {
               "id": "x2f",
-              "label": "Version 1",
+              "label": "V1",
               "date": "19 Nov 2026",
               "model": "models/x2_flip.glb",
               "size": "1,473 × 2,016 × 1,510 mm (height includes the comb cover; the machine body is 850 mm tall)",
               "mass": "107.6 kg",
               "cost": "150,000 baht (built by the project team)",
-              "change": "Replaces the four air-jet and roller-pair folding stations of four story version 0 with narrow belts and flip combs, based on a blanket-folding machine seen in a video clip. No air pump"
+              "change": "Replaces the four air-jet and roller-pair folding stations of four story V0 with narrow belts and flip combs, based on a blanket-folding machine seen in a video clip. No air pump"
             }
           ]
         },
@@ -156,7 +156,7 @@
           "versions": [
             {
               "id": "x1",
-              "label": "X1",
+              "label": "V0",
               "date": "18 Nov 2026",
               "model": "models/x1_diaper.glb",
               "anim": "anim/x1_diaper.json",
@@ -167,7 +167,7 @@
             },
             {
               "id": "x1two",
-              "label": "X1 two-half",
+              "label": "V1",
               "date": "7 Dec 2026",
               "model": "models/x1_two_half.glb",
               "size": "1,000 × 1,000 × 780 mm",
@@ -178,36 +178,36 @@
             },
             {
               "id": "x1two2",
-              "label": "X1 two-half, version 2",
+              "label": "V2",
               "date": "15 Dec 2026",
               "model": "models/x1_two_half_v2.glb",
               "anim": "anim/x1_two_half_v2.json",
               "size": "1,000 × 1,000 × 780 mm",
               "mass": "27.0 kg (excluding wiring)",
-              "cost": "Not priced for this version yet (previous version 65,000 baht)",
+              "cost": "Not priced for this version yet (V1: 65,000 baht)",
               "change": "Adds the large white pillowcase 18\"×27\", which finishes at the front-left corner: the right half makes fold 1, the rear-left plate flips forward for fold 2 (60 kg·cm servo), and a new exit door drops the fabric into a third stacking bin. The hand towel's fold 3 plate and exit door move onto the rear-left plate. Animated for all 3 fabrics"
             },
             {
               "id": "x1two3",
-              "label": "X1 two-half, version 3",
+              "label": "V3",
               "date": "15 Dec 2026",
               "model": "models/x1_two_half_v3.glb",
               "anim": "anim/x1_two_half_v3.json",
               "size": "1,000 × 1,000 × 780 mm",
               "mass": "28.1 kg (excluding wiring)",
-              "cost": "Not priced for this version yet (version 1: 65,000 baht)",
+              "cost": "Not priced for this version yet (V1: 65,000 baht)",
               "change": "Adds the polyester soiled-laundry bag, which finishes at the front-right corner: the operator makes fold 1 in mid-air, the left half makes fold 2, a new front-right plate makes fold 3, and a new exit door drops the bag into a fourth stacking bin. Plate 2 becomes a frame that carries the front-right plate and the exit door (60 kg·cm servo). The control box moves under the center of the machine. Animated for all 4 fabrics"
             },
             {
               "id": "x1two4",
-              "label": "X1 two-half, version 4",
+              "label": "V4",
               "date": "15 Dec 2026",
               "model": "models/x1_two_half_v4.glb",
               "anim": "anim/x1_two_half_v4.json",
               "size": "1,000 × 1,000 × 835 mm",
               "mass": "28.7 kg (excluding wiring)",
-              "cost": "Not priced for this version yet (version 1: 65,000 baht)",
-              "change": "Fixes the problem points of version 3: the deck is 40 mm higher so that all 4 stacking bins hold a full 10 pieces; the hinge axes of the halves and plates sit 8–15 mm above the deck so that the gap under each flipped plate suits the fabric thickness at every fold (using the diaper thickness measured on site); the bag exit door is now hinged on the left and wide enough for the bag; and plate 2 flips faster, in 0.85 seconds. Animated for all 4 fabrics"
+              "cost": "Not priced for this version yet (V1: 65,000 baht)",
+              "change": "Fixes the problem points of V3: the deck is 40 mm higher so that all 4 stacking bins hold a full 10 pieces; the hinge axes of the halves and plates sit 8–15 mm above the deck so that the gap under each flipped plate suits the fabric thickness at every fold (using the diaper thickness measured on site); the bag exit door is now hinged on the left and wide enough for the bag; and plate 2 flips faster, in 0.85 seconds. Animated for all 4 fabrics"
             }
           ]
         },
@@ -217,7 +217,7 @@
           "versions": [
             {
               "id": "r0",
-              "label": "Version 0",
+              "label": "V0",
               "date": "18 Nov 2026",
               "model": "models/x2_multi.glb",
               "size": "1,517 × 1,450 × 1,000 mm (exceeds T1, must stand on the floor)",
@@ -227,7 +227,7 @@
             },
             {
               "id": "r1",
-              "label": "Version 1",
+              "label": "V1",
               "date": "4 Dec 2026",
               "model": "models/white_zone.glb",
               "anim": "anim/white_zone.json",
@@ -238,7 +238,7 @@
             },
             {
               "id": "r2",
-              "label": "Version 2",
+              "label": "V2",
               "date": "7 Dec 2026",
               "model": "models/white_zone_r2.glb",
               "anim": "anim/white_zone_r2.json",
@@ -249,18 +249,18 @@
             },
             {
               "id": "r3",
-              "label": "Version 3",
+              "label": "V3",
               "date": "16 Dec 2026",
               "model": "models/white_zone_r3.glb",
               "anim": "anim/white_zone_r2.json",
               "size": "1,165 × 1,250 × 936 mm (including frame, motors, and trays)",
               "mass": "Not calculated yet",
               "cost": "Not priced yet",
-              "change": "The frame is lowered so that it is no higher than the tier 1 deck (posts and top beams reach 846 mm at most, down from 960 mm), and a mount for the button box is added on the front beam. The chain, motors, button box, and folding mechanism are the same as version 2, so the animation is shared with version 2"
+              "change": "The frame is lowered so that it is no higher than the tier 1 deck (posts and top beams reach 846 mm at most, down from 960 mm), and a mount for the button box is added on the front beam. The chain, motors, button box, and folding mechanism are the same as V2, so the animation is shared with V2"
             },
             {
               "id": "r4",
-              "label": "Version 4",
+              "label": "V4",
               "date": "17 Dec 2026",
               "model": "models/white_zone_r4.glb",
               "anim": "anim/white_zone_r4.json",
@@ -271,14 +271,14 @@
             },
             {
               "id": "r5",
-              "label": "Version 5",
+              "label": "V5",
               "date": "23 Dec 2026",
               "model": "models/white_zone_r5.glb",
               "anim": "anim/white_zone_r5.json",
               "size": "1,185 × 1,270 × 939 mm (including leveling feet; frame 1,165 × 1,250 mm)",
               "mass": "About 86 kg (calculated from the model, not weighed yet)",
               "cost": "Not priced yet (parts list ready: 311 items, 2,480 pieces)",
-              "change": "The push bar ends that used to hang free are now carried by track plates on all 4 tiers. Every tier uses the same short-finger clamp, released by a small servo motor. Pillowcases and hand towels slide into two left trays at different heights, along paths taken from a sliding simulation. Diapers are laid on a stack that lowers one piece at a time and is picked up from the back. Cables are tied along their whole length. The pillowcase is laid turned 90 degrees from version 4"
+              "change": "The push bar ends that used to hang free are now carried by track plates on all 4 tiers. Every tier uses the same short-finger clamp, released by a small servo motor. Pillowcases and hand towels slide into two left trays at different heights, along paths taken from a sliding simulation. Diapers are laid on a stack that lowers one piece at a time and is picked up from the back. Cables are tied along their whole length. The pillowcase is laid turned 90 degrees from V4"
             }
           ]
         }
