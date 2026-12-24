@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="th">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>แบบเครื่องพับผ้า MfE02/2026</title>
+  <title>Folding Machine Designs MfE02/2026</title>
   <link rel="icon" href="data:,">
-  <meta name="description" content="แบบจำลอง 3 มิติของเครื่องพับผ้าทุกแบบและทุกฉบับที่แก้ ของโครงงาน MfE02/2026">
+  <meta name="description" content="3D models of every folding machine design and revision in project MfE02/2026">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
@@ -23,25 +23,25 @@
   <header class="top">
     <button class="icon-button menu-button" type="button" aria-expanded="false" aria-controls="designs" id="menu-button">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-      <span class="visually-hidden">รายการแบบ</span>
+      <span class="visually-hidden">Design list</span>
     </button>
     <div class="brand">
-      <h1>แบบเครื่องพับผ้า</h1>
-      <p>โครงงาน MfE02/2026 · งานจ่ายผ้ากลาง โรงพยาบาลสงขลานครินทร์</p>
+      <h1>Folding Machine Designs</h1>
+      <p>Project MfE02/2026 · Central Linen Service, Songklanagarind Hospital</p>
     </div>
   </header>
 
   <div class="layout">
-    <nav class="designs" id="designs" aria-label="รายการแบบ" data-open="false"></nav>
+    <nav class="designs" id="designs" aria-label="Design list" data-open="false"></nav>
 
     <main class="main">
       <section class="design-head">
-        <h2 id="design-title">กำลังโหลดรายการแบบ</h2>
+        <h2 id="design-title">Loading designs</h2>
         <div class="row">
-          <div class="versions" id="versions" role="tablist" aria-label="ฉบับที่แก้"></div>
+          <div class="versions" id="versions" role="tablist" aria-label="Versions"></div>
           <label class="switch">
             <input type="checkbox" id="compare-toggle">
-            <span>เทียบ 2 ฉบับ</span>
+            <span>Compare 2 versions</span>
           </label>
         </div>
       </section>
@@ -50,22 +50,22 @@
 
       <section class="player" id="player" hidden>
         <div class="player-row">
-          <button class="play" type="button" id="play" aria-label="หยุด">
+          <button class="play" type="button" id="play" aria-label="Pause">
             <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-pause"><path d="M8 5v14M16 5v14"/></svg>
             <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-play"><path d="M7 5l12 7-12 7z"/></svg>
           </button>
-          <input type="range" id="scrub" min="0" max="100" value="0" aria-label="ตำแหน่งในภาพเคลื่อนไหว">
-          <select id="speed" aria-label="ความเร็ว">
+          <input type="range" id="scrub" min="0" max="100" value="0" aria-label="Animation position">
+          <select id="speed" aria-label="Speed">
             <option value="0.25">0.25×</option>
             <option value="0.5">0.5×</option>
             <option value="1" selected>1×</option>
           </select>
         </div>
         <div class="player-row">
-          <div class="cloths" id="cloths" role="radiogroup" aria-label="ชนิดผ้า"></div>
+          <div class="cloths" id="cloths" role="radiogroup" aria-label="Fabric type"></div>
           <label class="switch">
             <input type="checkbox" id="xray">
-            <span>มองทะลุ</span>
+            <span>X-ray</span>
           </label>
         </div>
         <p class="caption" id="caption" aria-live="polite"></p>
@@ -78,8 +78,8 @@
   <template id="viewer-template">
     <article class="viewer">
       <div class="viewer-bar">
-        <select class="viewer-version" aria-label="ฉบับในช่องนี้"></select>
-        <button class="icon-button reset" type="button" aria-label="คืนมุมมอง">
+        <select class="viewer-version" aria-label="Version in this viewer"></select>
+        <button class="icon-button reset" type="button" aria-label="Reset view">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4"/></svg>
         </button>
       </div>
@@ -87,8 +87,8 @@
         <canvas></canvas>
         <div class="status" data-state="loading">
           <div class="spinner" aria-hidden="true"></div>
-          <p class="status-text">กำลังโหลดแบบจำลอง</p>
-          <button class="retry" type="button">ลองใหม่</button>
+          <p class="status-text">Loading model</p>
+          <button class="retry" type="button">Try again</button>
         </div>
       </div>
     </article>

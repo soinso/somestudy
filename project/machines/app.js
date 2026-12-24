@@ -6,12 +6,12 @@ import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
 const DEFAULT_DESIGN = "whitezone";
 const VIEW_DIRECTION = new THREE.Vector3(1, 0.72, 1.18).normalize();
 const XRAY_OPACITY = 0.22;
-const CLOTH_NAMES = { diaper: "ผ้าอ้อม", pillow: "ปลอกหมอน", towel: "ผ้าเช็ดมือ" };
+const CLOTH_NAMES = { diaper: "Diaper", pillow: "Pillowcase", towel: "Hand towel", bag: "Soiled-laundry bag" };
 const TEXT = {
-  loading: "กำลังโหลดแบบจำลอง",
-  error: "โหลดแบบจำลองไม่สำเร็จ ตรวจการเชื่อมต่อแล้วลองใหม่",
-  catalogError: "โหลดรายการแบบไม่สำเร็จ ลองโหลดหน้านี้ใหม่",
-  single: "แบบนี้มีฉบับเดียว จึงยังเทียบไม่ได้",
+  loading: "Loading model",
+  error: "Could not load the model. Check your connection and try again.",
+  catalogError: "Could not load the designs. Reload this page.",
+  single: "This design has only one version, so there is nothing to compare.",
 };
 
 const loader = new GLTFLoader();
@@ -275,7 +275,7 @@ function renderNav() {
       label.textContent = design.title;
       const badge = document.createElement("span");
       badge.className = "badge";
-      badge.textContent = `${design.versions.length} ฉบับ`;
+      badge.textContent = `${design.versions.length} ${design.versions.length === 1 ? "version" : "versions"}`;
       button.append(label, badge);
       button.addEventListener("click", () => {
         location.hash = `${design.id}/${design.versions.at(-1).id}`;
@@ -366,7 +366,7 @@ function renderCards() {
     date.textContent = version.date;
     heading.append(date);
     const list = document.createElement("dl");
-    for (const [term, value] of [["ขนาด", version.size], ["น้ำหนัก", version.mass], ["ต้นทุน", version.cost], ["สิ่งที่เปลี่ยน", version.change]]) {
+    for (const [term, value] of [["Size", version.size], ["Weight", version.mass], ["Cost", version.cost], ["Changes", version.change]]) {
       const dt = document.createElement("dt");
       dt.textContent = term;
       const dd = document.createElement("dd");
@@ -440,7 +440,7 @@ function selectTrack(track) {
 function setPlaying(playing) {
   state.playing = playing;
   elements.play.dataset.playing = String(playing);
-  elements.play.setAttribute("aria-label", playing ? "หยุด" : "เล่น");
+  elements.play.setAttribute("aria-label", playing ? "Pause" : "Play");
 }
 
 function route() {
@@ -449,7 +449,7 @@ function route() {
   const designChanged = state.design !== design;
   state.design = design;
   elements.title.textContent = design.title;
-  document.title = `${design.title} · แบบเครื่องพับผ้า`;
+  document.title = `${design.title} · Folding Machine Designs`;
   elements.nav.querySelectorAll(".design-link").forEach((button) => button.setAttribute("aria-current", String(button.dataset.id === design.id)));
   const canCompare = design.versions.length > 1;
   elements.compare.disabled = !canCompare;

@@ -1,289 +1,284 @@
 {
   "groups": [
     {
-      "title": "แบบในงบ ผ้ากลุ่ม 1",
+      "title": "Single-fabric folding machines",
       "designs": [
         {
           "id": "diaper",
-          "title": "เครื่องพับผ้าอ้อมใหญ่ 36\"×36\"",
+          "title": "Large diaper 36\"×36\"",
           "versions": [
             {
               "id": "v1",
               "label": "V1",
-              "date": "8 ต.ค. 2569",
+              "date": "8 Oct 2026",
               "model": "models/v1_diaper.glb",
-              "size": "550 × 442 × 423 มม. (ไม่รวมชุดแป้นเหยียบ แผ่นพับตั้ง 90° สูง 612 มม.)",
-              "mass": "9.8 กก. (เครื่อง 8.87 + ชุดแป้นเหยียบ 0.95)",
-              "cost": "ไม่มีข้อมูล (ต้นทุนของร่างเดิมถูกลบเมื่อ 11 ต.ค. 2569)",
-              "change": "ฉบับแรก แผ่นพับกับบานรับทำงานด้วยแป้นเหยียบผ่านลวดสลิงและกลอน"
+              "size": "550 × 442 × 423 mm (excluding the pedal unit; 612 mm tall with the folding plate upright at 90°)",
+              "mass": "9.8 kg (machine 8.87 + pedal unit 0.95)",
+              "cost": "No data (the cost of the earlier draft was removed on 11 Oct 2026)",
+              "change": "First version. A foot pedal drives the folding plate and exit door through a wire cable and latch"
             },
             {
               "id": "v2",
               "label": "V2",
-              "date": "11 ต.ค. 2569",
+              "date": "11 Oct 2026",
               "model": "models/v2_diaper.glb",
-              "size": "582 × 369 × 368 มม. (ท่าเริ่ม ใหญ่สุดทุกท่า 582 × 619 × 557 มม.)",
-              "mass": "4.25 กก.",
-              "cost": "2,263–2,395 บาท",
-              "change": "เลือกแนวทางใหม่ด้วยหลักการทางวิศวกรรม (10–11 ต.ค. 2569) เป็นเครื่องตั้งโต๊ะที่พับทบสุดท้าย ใช้ Servo motor 1 ตัว ปล่อยผ้าลงกองด้วยบานรับ และนับ"
+              "size": "582 × 369 × 368 mm (starting position; largest envelope 582 × 619 × 557 mm)",
+              "mass": "4.25 kg",
+              "cost": "2,263–2,395 baht",
+              "change": "New approach selected on engineering principles (10–11 Oct 2026): a tabletop machine that makes the last fold with one servo motor, drops the fabric onto the stack through an exit door, and counts it"
             }
           ]
         },
         {
           "id": "pillow",
-          "title": "ปลอกหมอนใหญ่สีขาว 18\"×27\"",
+          "title": "Large white pillowcase 18\"×27\"",
           "versions": [
             {
               "id": "v1",
               "label": "V1",
-              "date": "8 ต.ค. 2569",
+              "date": "8 Oct 2026",
               "model": "models/v1_pillow.glb",
-              "size": "648 × 584 × 423 มม. (ไม่รวมชุดแป้นเหยียบ แผ่นพับตั้ง 90° สูง 661 มม.)",
-              "mass": "11.9 กก. (เครื่อง 10.99 + ชุดแป้นเหยียบ 0.95)",
-              "cost": "ไม่มีข้อมูล (ต้นทุนของร่างเดิมถูกลบเมื่อ 11 ต.ค. 2569)",
-              "change": "ฉบับแรก กลไกเดียวกับเครื่องพับผ้าอ้อม V1 ปรับขนาดตามผ้า"
+              "size": "648 × 584 × 423 mm (excluding the pedal unit; 661 mm tall with the folding plate upright at 90°)",
+              "mass": "11.9 kg (machine 10.99 + pedal unit 0.95)",
+              "cost": "No data (the cost of the earlier draft was removed on 11 Oct 2026)",
+              "change": "First version. Same mechanism as the large diaper machine V1, resized for this fabric"
             },
             {
               "id": "v2",
               "label": "V2",
-              "date": "11 ต.ค. 2569",
+              "date": "11 Oct 2026",
               "model": "models/v2_pillow.glb",
-              "size": "301 × 464 × 213 มม. (ใหญ่สุดทุกท่า 301 × 532 × 213 มม.)",
-              "mass": "2.62 กก.",
-              "cost": "1,122–1,260 บาท",
-              "change": "เลือกแนวทางใหม่ (10–11 ต.ค. 2569) เปลี่ยนจากเครื่องเป็นถาดพับมีขอบกั้น 2 ด้าน ไม่มีตัวขับ นับด้วยน้ำหนัก"
+              "size": "301 × 464 × 213 mm (largest envelope 301 × 532 × 213 mm)",
+              "mass": "2.62 kg",
+              "cost": "1,122–1,260 baht",
+              "change": "New approach (10–11 Oct 2026): the machine became a folding tray with guard edges on two sides, no actuator, and counting by weight"
             }
           ]
         },
         {
           "id": "towel2448",
-          "title": "ผ้าเช็ดตัว 24\"×48\"",
+          "title": "Towel 24\"×48\"",
           "versions": [
             {
               "id": "v1",
               "label": "V1",
-              "date": "8 ต.ค. 2569",
+              "date": "8 Oct 2026",
               "model": "models/v1_towel2448.glb",
-              "size": "702 × 518 × 598 มม. (ไม่รวมชุดแป้นเหยียบ แผ่นพับตั้ง 90° สูง 863 มม.)",
-              "mass": "13.3 กก. (เครื่อง 12.38 + ชุดแป้นเหยียบ 0.95)",
-              "cost": "ไม่มีข้อมูล (ต้นทุนของร่างเดิมถูกลบเมื่อ 11 ต.ค. 2569)",
-              "change": "ฉบับแรก กลไกเดียวกับเครื่องพับผ้าอ้อม V1 ปรับขนาดตามผ้า"
+              "size": "702 × 518 × 598 mm (excluding the pedal unit; 863 mm tall with the folding plate upright at 90°)",
+              "mass": "13.3 kg (machine 12.38 + pedal unit 0.95)",
+              "cost": "No data (the cost of the earlier draft was removed on 11 Oct 2026)",
+              "change": "First version. Same mechanism as the large diaper machine V1, resized for this fabric"
             },
             {
               "id": "v2",
               "label": "V2",
-              "date": "11 ต.ค. 2569",
+              "date": "11 Oct 2026",
               "model": "models/v2_towel2448.glb",
-              "size": "638 × 888 × 211 มม. (ใหญ่สุดทุกท่า 638 × 888 × 501 มม.)",
-              "mass": "3.75 กก.",
-              "cost": "2,192–2,362 บาท",
-              "change": "เลือกแนวทางใหม่ (10–11 ต.ค. 2569) เป็นเครื่องตั้งโต๊ะที่พับทบสุดท้าย ใช้ Servo motor 2 ตัว ปล่อยผ้าลงกองด้วยแผ่นรองเลื่อน"
+              "size": "638 × 888 × 211 mm (largest envelope 638 × 888 × 501 mm)",
+              "mass": "3.75 kg",
+              "cost": "2,192–2,362 baht",
+              "change": "New approach (10–11 Oct 2026): a tabletop machine that makes the last fold with two servo motors and drops the fabric onto the stack with a sliding support plate"
             }
           ]
         },
         {
           "id": "bag",
-          "title": "ถุงใส่ผ้าเปื้อนโพลีเอสเตอร์",
+          "title": "Polyester soiled-laundry bag",
           "versions": [
             {
               "id": "v2",
               "label": "V2",
-              "date": "11 ต.ค. 2569",
+              "date": "11 Oct 2026",
               "model": "models/v2_bag.glb",
-              "size": "261 × 404 × 353 มม. (ใหญ่สุดทุกท่า 261 × 432 × 353 มม.)",
-              "mass": "2.52 กก.",
-              "cost": "1,058–1,196 บาท",
-              "change": "ฉบับแรก ถาดพับมีขอบกั้น 2 ด้าน ไม่มีตัวขับ นับด้วยน้ำหนัก"
+              "size": "261 × 404 × 353 mm (largest envelope 261 × 432 × 353 mm)",
+              "mass": "2.52 kg",
+              "cost": "1,058–1,196 baht",
+              "change": "First version. A folding tray with guard edges on two sides, no actuator, and counting by weight"
             }
           ]
         },
         {
           "id": "handtowel",
-          "title": "ผ้าเช็ดมือมีหู 36\"",
+          "title": "Hand towel with loop 36\"",
           "versions": [
             {
               "id": "v2",
               "label": "V2",
-              "date": "11 ต.ค. 2569",
+              "date": "11 Oct 2026",
               "model": "models/v2_handtowel.glb",
-              "size": "436 × 416 × 288 มม. (ใหญ่สุดทุกท่า 436 × 666 × 400 มม.)",
-              "mass": "3.35 กก.",
-              "cost": "2,009–2,141 บาท",
-              "change": "ฉบับแรก เครื่องตั้งโต๊ะที่พับทบสุดท้าย ใช้ Servo motor 1 ตัว ปล่อยผ้าลงกองด้วยบานรับ และนับ"
+              "size": "436 × 416 × 288 mm (largest envelope 436 × 666 × 400 mm)",
+              "mass": "3.35 kg",
+              "cost": "2,009–2,141 baht",
+              "change": "First version. A tabletop machine that makes the last fold with one servo motor, drops the fabric onto the stack through an exit door, and counts it"
             }
           ]
         },
         {
           "id": "towel12",
-          "title": "ผ้าเช็ดตัวสีขาว 12\"×12\"",
+          "title": "White towel 12\"×12\"",
           "versions": [
             {
               "id": "v1",
               "label": "V1",
-              "date": "8 ต.ค. 2569",
+              "date": "8 Oct 2026",
               "model": "models/v1_towel12.glb",
-              "size": "397 × 505 × 308 มม. (ไม่รวมชุดแป้นเหยียบ แผ่นพับตั้ง 90° สูง 421 มม.)",
-              "mass": "8.4 กก. (เครื่อง 7.46 + ชุดแป้นเหยียบ 0.95)",
-              "cost": "ไม่มีข้อมูล (ต้นทุนของร่างเดิมถูกลบเมื่อ 11 ต.ค. 2569)",
-              "change": "ฉบับแรก กลไกเดียวกับเครื่องพับผ้าอ้อม V1 ปรับขนาดตามผ้า ไม่มีฉบับต่อจากนี้"
+              "size": "397 × 505 × 308 mm (excluding the pedal unit; 421 mm tall with the folding plate upright at 90°)",
+              "mass": "8.4 kg (machine 7.46 + pedal unit 0.95)",
+              "cost": "No data (the cost of the earlier draft was removed on 11 Oct 2026)",
+              "change": "First version. Same mechanism as the large diaper machine V1, resized for this fabric. No later version"
             }
           ]
         }
       ]
     },
     {
-      "title": "แบบที่ไม่จำกัดงบ",
+      "title": "Multi-fabric folding machines",
       "designs": [
         {
-          "id": "x1",
-          "title": "X1 เครื่องพับผ้าอ้อมใหญ่ที่พับเองทุกขั้นตอน",
+          "id": "x2",
+          "title": "x2",
           "versions": [
             {
-              "id": "x1",
-              "label": "X1",
-              "date": "18 พ.ย. 2569",
-              "model": "models/x1_diaper.glb",
-              "anim": "anim/x1_diaper.json",
-              "size": "1,000 × 1,000 × 780 มม.",
-              "mass": "34.3 กก.",
-              "cost": "80,000 บาท (คณะผู้จัดทำสร้างเอง)",
-              "change": "ฉบับแรก แผ่นพับ 4 แผ่นขับด้วย Stepper motor บานรับปล่อยผ้าลงช่องรับกอง รอบละประมาณ 5 วินาที"
+              "id": "x2",
+              "label": "X2 original",
+              "date": "18 Nov 2026",
+              "model": "models/x2_multi.glb",
+              "size": "1,517 × 1,450 × 1,000 mm (exceeds T1, must stand on the floor)",
+              "mass": "138.5 kg (exceeds T2)",
+              "cost": "No longer used in the proposal (replaced by X2 flip-plate)",
+              "change": "First version. Four folding stations with air jets and roller pairs on two conveyor sections (Y and X)"
             },
             {
-              "id": "x1two",
-              "label": "X1 แบบสองซีก",
-              "date": "7 ธ.ค. 2569",
-              "model": "models/x1_two_half.glb",
-              "size": "1,000 × 1,000 × 780 มม.",
-              "mass": "25.4 กก. (ไม่รวมสายไฟ)",
-              "cost": "65,000 บาท (คณะผู้จัดทำสร้างเอง ประมาณการ)",
-              "change": "ซีกซ้ายและซีกขวาพลิกแยกกัน ซีกซ้ายรับผ้าอ้อม ซีกขวารับผ้าเช็ดมือ มีช่องรับกองแยก 2 ช่อง ตัวขับเป็นเซอร์โวและสเต็ปมอเตอร์ชุดเล็กลง มีภาพการพับทั้ง 2 ชนิด",
-              "anim": "anim/x1_two_half.json"
-            },
-            {
-              "id": "x1two2",
-              "label": "X1 แบบสองซีก ฉบับ 2",
-              "date": "15 ธ.ค. 2569",
-              "model": "models/x1_two_half_v2.glb",
-              "anim": "anim/x1_two_half_v2.json",
-              "size": "1,000 × 1,000 × 780 มม.",
-              "mass": "27.0 กก. (ไม่รวมสายไฟ)",
-              "cost": "ยังไม่ได้คิดราคาของฉบับนี้ (ฉบับก่อน 65,000 บาท)",
-              "change": "เพิ่มปลอกหมอนใหญ่สีขาว 18\"×27\" ที่พับจบมุมซ้ายหน้า: ซีกขวาพับทบ 1 แผ่นหลังซ้ายพลิกมาหน้าเป็นทบ 2 (ใช้เซอร์โว 60 กก.ซม.) แล้วบานรับใหม่ปล่อยผ้าลงช่องรับกองช่องที่ 3 แผ่นพับทบ 3 และบานรับของผ้าเช็ดมือย้ายไปอยู่บนแผ่นหลังซ้าย มีภาพการพับทั้ง 3 ชนิด"
-            },
-            {
-              "id": "x1two3",
-              "label": "X1 แบบสองซีก ฉบับ 3",
-              "date": "15 ธ.ค. 2569",
-              "model": "models/x1_two_half_v3.glb",
-              "anim": "anim/x1_two_half_v3.json",
-              "size": "1,000 × 1,000 × 780 มม.",
-              "mass": "28.1 กก. (ไม่รวมสายไฟ)",
-              "cost": "ยังไม่ได้คิดราคาของฉบับนี้ (ฉบับ 1 65,000 บาท)",
-              "change": "เพิ่มถุงใส่ผ้าเปื้อนโพลีเอสเตอร์ที่พับจบมุมขวาหน้า: คนพับทบ 1 กลางอากาศ ซีกซ้ายพับทบ 2 แผ่นขวาหน้าแผ่นใหม่พับทบ 3 แล้วบานรับใหม่ปล่อยผ้าลงช่องรับกองช่องที่ 4 แผ่นที่ 2 เปลี่ยนเป็นโครงที่ถือแผ่นขวาหน้าและบานรับ (ใช้เซอร์โว 60 กก.ซม.) กล่องควบคุมย้ายมาใต้กลางเครื่อง มีภาพการพับทั้ง 4 ชนิด"
-            },
-            {
-              "id": "x1two4",
-              "label": "X1 แบบสองซีก ฉบับ 4",
-              "date": "15 ธ.ค. 2569",
-              "model": "models/x1_two_half_v4.glb",
-              "anim": "anim/x1_two_half_v4.json",
-              "size": "1,000 × 1,000 × 835 มม.",
-              "mass": "28.7 กก. (ไม่รวมสายไฟ)",
-              "cost": "ยังไม่ได้คิดราคาของฉบับนี้ (ฉบับ 1 65,000 บาท)",
-              "change": "แก้จุดที่มีปัญหาของฉบับ 3: แท่นสูงขึ้น 40 มม. ให้ช่องรับทั้ง 4 ช่องรับผ้าได้ครบ 10 ชิ้น แนวเพลาของซีกและแผ่นพับอยู่สูงกว่าแท่น 8–15 มม. ให้ช่องว่างตอนแผ่นพลิกทับพอกับความหนาผ้าทุกทบ (ใช้ความหนาผ้าอ้อมจากค่าวัดหน้างาน) บานรับถุงเปลี่ยนเป็นบานพับด้านซ้ายที่กว้างพอกับถุง และแผ่นที่ 2 พลิกเร็วขึ้นเป็น 0.85 วินาที มีภาพการพับทั้ง 4 ชนิด"
+              "id": "x2f",
+              "label": "X2 flip-plate",
+              "date": "19 Nov 2026",
+              "model": "models/x2_flip.glb",
+              "size": "1,473 × 2,016 × 1,510 mm (height includes the comb cover; the machine body is 850 mm tall)",
+              "mass": "107.6 kg",
+              "cost": "150,000 baht (built by the project team)",
+              "change": "Replaces the four air-jet and roller-pair folding stations with narrow belts and flip combs, based on a blanket-folding machine seen in a video clip. No air pump"
             }
           ]
         },
         {
-          "id": "x2",
-          "title": "X2 เครื่องพับผ้าลำดับ 1–5 ทุกชนิด",
+          "id": "x1",
+          "title": "corner x4",
           "versions": [
             {
-              "id": "x2",
-              "label": "X2 เดิม",
-              "date": "18 พ.ย. 2569",
-              "model": "models/x2_multi.glb",
-              "size": "1,517 × 1,450 × 1,000 มม. (เกิน T1 ต้องตั้งพื้น)",
-              "mass": "138.5 กก. (เกิน T2)",
-              "cost": "ไม่ใช้ในข้อเสนอแล้ว (ใช้ X2 แบบแผ่นพลิกแทน)",
-              "change": "ฉบับแรก จุดพับ 4 จุดแบบลมเป่ากับลูกกลิ้งคู่ บนสายพาน 2 ช่วง (Y และ X)"
+              "id": "x1",
+              "label": "X1",
+              "date": "18 Nov 2026",
+              "model": "models/x1_diaper.glb",
+              "anim": "anim/x1_diaper.json",
+              "size": "1,000 × 1,000 × 780 mm",
+              "mass": "34.3 kg",
+              "cost": "80,000 baht (built by the project team)",
+              "change": "First version. Four folding plates driven by stepper motors, with an exit door that drops the fabric into the stacking bin. About 5 seconds per cycle"
             },
             {
-              "id": "x2f",
-              "label": "X2 แผ่นพลิก",
-              "date": "19 พ.ย. 2569",
-              "model": "models/x2_flip.glb",
-              "size": "1,473 × 2,016 × 1,510 มม. (สูงรวมฝาครอบหวี ตัวเครื่องสูง 850 มม.)",
-              "mass": "107.6 กก.",
-              "cost": "150,000 บาท (คณะผู้จัดทำสร้างเอง)",
-              "change": "เปลี่ยนจุดพับแบบลมเป่าและลูกกลิ้งคู่ 4 จุด เป็นสายพานเส้นแคบกับหวีพลิก ตามเครื่องพับผ้าห่มในคลิป ไม่ใช้ปั๊มลม"
+              "id": "x1two",
+              "label": "X1 two-half",
+              "date": "7 Dec 2026",
+              "model": "models/x1_two_half.glb",
+              "size": "1,000 × 1,000 × 780 mm",
+              "mass": "25.4 kg (excluding wiring)",
+              "cost": "65,000 baht (built by the project team, estimate)",
+              "change": "The left and right halves flip separately: the left takes diapers and the right takes hand towels, each with its own stacking bin. Drives are smaller servo and stepper motors. Animated for both fabrics",
+              "anim": "anim/x1_two_half.json"
+            },
+            {
+              "id": "x1two2",
+              "label": "X1 two-half, version 2",
+              "date": "15 Dec 2026",
+              "model": "models/x1_two_half_v2.glb",
+              "anim": "anim/x1_two_half_v2.json",
+              "size": "1,000 × 1,000 × 780 mm",
+              "mass": "27.0 kg (excluding wiring)",
+              "cost": "Not priced for this version yet (previous version 65,000 baht)",
+              "change": "Adds the large white pillowcase 18\"×27\", which finishes at the front-left corner: the right half makes fold 1, the rear-left plate flips forward for fold 2 (60 kg·cm servo), and a new exit door drops the fabric into a third stacking bin. The hand towel's fold 3 plate and exit door move onto the rear-left plate. Animated for all 3 fabrics"
+            },
+            {
+              "id": "x1two3",
+              "label": "X1 two-half, version 3",
+              "date": "15 Dec 2026",
+              "model": "models/x1_two_half_v3.glb",
+              "anim": "anim/x1_two_half_v3.json",
+              "size": "1,000 × 1,000 × 780 mm",
+              "mass": "28.1 kg (excluding wiring)",
+              "cost": "Not priced for this version yet (version 1: 65,000 baht)",
+              "change": "Adds the polyester soiled-laundry bag, which finishes at the front-right corner: the operator makes fold 1 in mid-air, the left half makes fold 2, a new front-right plate makes fold 3, and a new exit door drops the bag into a fourth stacking bin. Plate 2 becomes a frame that carries the front-right plate and the exit door (60 kg·cm servo). The control box moves under the center of the machine. Animated for all 4 fabrics"
+            },
+            {
+              "id": "x1two4",
+              "label": "X1 two-half, version 4",
+              "date": "15 Dec 2026",
+              "model": "models/x1_two_half_v4.glb",
+              "anim": "anim/x1_two_half_v4.json",
+              "size": "1,000 × 1,000 × 835 mm",
+              "mass": "28.7 kg (excluding wiring)",
+              "cost": "Not priced for this version yet (version 1: 65,000 baht)",
+              "change": "Fixes the problem points of version 3: the deck is 40 mm higher so that all 4 stacking bins hold a full 10 pieces; the hinge axes of the halves and plates sit 8–15 mm above the deck so that the gap under each flipped plate suits the fabric thickness at every fold (using the diaper thickness measured on site); the bag exit door is now hinged on the left and wide enough for the bag; and plate 2 flips faster, in 0.85 seconds. Animated for all 4 fabrics"
             }
           ]
-        }
-      ]
-    },
-    {
-      "title": "เครื่องโซนผ้าขาว กลุ่มพับครึ่ง",
-      "designs": [
+        },
         {
           "id": "whitezone",
-          "title": "เครื่องพับผ้าโซนผ้าขาว 4 ชั้น",
+          "title": "four story",
           "versions": [
             {
               "id": "r1",
-              "label": "ฉบับ 1",
-              "date": "4 ธ.ค. 2569",
+              "label": "Version 1",
+              "date": "4 Dec 2026",
               "model": "models/white_zone.glb",
               "anim": "anim/white_zone.json",
-              "size": "1,000 × 1,000 × 977 มม.",
-              "mass": "ประมาณ 43 กก.",
-              "cost": "เครื่องจริง 14,633 บาท (ไม่รวมแผ่น ACP) · Prototype 9,990 บาท (โครงไม้) หรือ 11,730 บาท (โครงอะลูมิเนียม)",
-              "change": "ฉบับแรก แท่งดันเฉียงดันผ้าลงร่อง ลูกกลิ้งคู่ดึงผ้าลงรางไปชั้นถัดไป พับผ้าอ้อม ปลอกหมอน และผ้าเช็ดมือ"
+              "size": "1,000 × 1,000 × 977 mm",
+              "mass": "About 43 kg",
+              "cost": "Real machine 14,633 baht (excluding ACP sheets) · Prototype 9,990 baht (wood frame) or 11,730 baht (aluminum frame)",
+              "change": "First version. A diagonal push bar presses the fabric into a slot, and a roller pair pulls it down a chute to the next tier. Folds diapers, pillowcases, and hand towels"
             },
             {
               "id": "r2",
-              "label": "ฉบับ 2",
-              "date": "7 ธ.ค. 2569",
+              "label": "Version 2",
+              "date": "7 Dec 2026",
               "model": "models/white_zone_r2.glb",
               "anim": "anim/white_zone_r2.json",
-              "size": "ประมาณ 1,165 × 1,250 × 960 มม. (รวมโครง มอเตอร์ และถาด)",
-              "mass": "ยังไม่ได้คิด",
-              "cost": "ยังไม่ได้หาราคา",
-              "change": "เอาลูกกลิ้งออก โซ่ข้างเดียวพาแท่งดันวิ่งตามรางรูปตัว C กดผ้าลงร่องแล้วพาไปวางชนขอบกั้นชั้นถัดไป ตัวหนีบจับผ้าตอนแท่งดันกลับ บานชั้น 3 ชั้น 4 และบานรับใต้ชั้น 4 เอียงส่งผ้าลงถาด"
+              "size": "About 1,165 × 1,250 × 960 mm (including frame, motors, and trays)",
+              "mass": "Not calculated yet",
+              "cost": "Not priced yet",
+              "change": "Rollers removed. A chain on one side carries the push bar along a C-shaped track, pressing the fabric into the slot and laying it against the guard edge of the next tier. Clamps hold the fabric while the push bar returns. The tier 3 leaf, tier 4 leaf, and exit leaf under tier 4 tilt to send the fabric to the tray"
             },
             {
               "id": "r3",
-              "label": "ฉบับ 3",
-              "date": "16 ธ.ค. 2569",
+              "label": "Version 3",
+              "date": "16 Dec 2026",
               "model": "models/white_zone_r3.glb",
               "anim": "anim/white_zone_r2.json",
-              "size": "1,165 × 1,250 × 936 มม. (รวมโครง มอเตอร์ และถาด)",
-              "mass": "ยังไม่ได้คิด",
-              "cost": "ยังไม่ได้หาราคา",
-              "change": "ลดโครงลงไม่ให้สูงกว่าแท่นชั้น 1 (เสาและคานบนสูงสุด 846 มม. เดิม 960 มม.) และเพิ่มแท่นรองกล่องปุ่มบนคานหน้า โซ่ มอเตอร์ กล่องปุ่ม และกลไกพับเหมือนฉบับ 2 ภาพเคลื่อนไหวจึงใช้ชุดเดียวกับฉบับ 2"
+              "size": "1,165 × 1,250 × 936 mm (including frame, motors, and trays)",
+              "mass": "Not calculated yet",
+              "cost": "Not priced yet",
+              "change": "The frame is lowered so that it is no higher than the tier 1 deck (posts and top beams reach 846 mm at most, down from 960 mm), and a mount for the button box is added on the front beam. The chain, motors, button box, and folding mechanism are the same as version 2, so the animation is shared with version 2"
             },
             {
               "id": "r4",
-              "label": "ฉบับ 4",
-              "date": "17 ธ.ค. 2569",
+              "label": "Version 4",
+              "date": "17 Dec 2026",
               "model": "models/white_zone_r4.glb",
               "anim": "anim/white_zone_r4.json",
-              "size": "1,185 × 1,270 × 944 มม. (รวมขาปรับระดับ โครง 1,165 × 1,250 มม.)",
-              "mass": "ประมาณ 79 กก. (คิดจากแบบจำลอง ยังไม่ได้ชั่ง)",
-              "cost": "ยังไม่ได้หาราคา (มีรายการของ 263 รายการ 2,105 ชิ้นแล้ว)",
-              "change": "เก็บรายละเอียดเครื่องจริง: ทุกชิ้นมีจุดยึดและน็อตครบ ชุดโซ่เป็นแผ่นรางคู่กับลูกปืนรับแท่งดัน ฝาครอบและตัวปรับความตึงโซ่ ตัวหนีบแบบกลไกในขอบกั้น บานพับเปียโนกับ Servo motor ขับบาน ขอบกั้นชั้น 2 เลื่อนบนราง MGN9 ตู้ไฟ กล่องปุ่ม 2 กล่อง และรางสายไฟ"
+              "size": "1,185 × 1,270 × 944 mm (including leveling feet; frame 1,165 × 1,250 mm)",
+              "mass": "About 79 kg (calculated from the model, not weighed yet)",
+              "cost": "Not priced yet (parts list ready: 263 items, 2,105 pieces)",
+              "change": "Full real-machine detail: every part has its mounts and fasteners. The chain modules are twin track plates with ball bearings that carry the push bar, plus covers and chain tensioners. Mechanical clamps are built into the guard edges, piano hinges and servo motors drive the leaves, and the tier 2 guard edge slides on MGN9 rails. Includes the electrical cabinet, 2 button boxes, and cable trunking"
             },
             {
               "id": "r5",
-              "label": "ฉบับ 5",
-              "date": "23 ธ.ค. 2569",
+              "label": "Version 5",
+              "date": "23 Dec 2026",
               "model": "models/white_zone_r5.glb",
               "anim": "anim/white_zone_r5.json",
-              "size": "1,185 × 1,270 × 939 มม. (รวมขาปรับระดับ โครง 1,165 × 1,250 มม.)",
-              "mass": "ประมาณ 86 กก. (คิดจากแบบจำลอง ยังไม่ได้ชั่ง)",
-              "cost": "ยังไม่ได้หาราคา (มีรายการของ 311 รายการ 2,480 ชิ้นแล้ว)",
-              "change": "ปลายแท่งดันข้างที่เคยลอยมีแผ่นรางรับครบ 4 ชั้น ตัวหนีบทุกชั้นเป็นนิ้วสั้นแบบเดียวกันและปล่อยด้วย Servo motor ตัวเล็ก ปลอกหมอนกับผ้าเช็ดมือไหลลงถาดซ้าย 2 ระดับตามเส้นทางจากการจำลองการไหล ผ้าอ้อมวางบนกองที่ลดระดับทีละชิ้นและหยิบจากด้านหลัง สายไฟมีที่รัดตลอดทาง ปลอกหมอนวางหมุน 90 องศาจากฉบับ 4"
+              "size": "1,185 × 1,270 × 939 mm (including leveling feet; frame 1,165 × 1,250 mm)",
+              "mass": "About 86 kg (calculated from the model, not weighed yet)",
+              "cost": "Not priced yet (parts list ready: 311 items, 2,480 pieces)",
+              "change": "The push bar ends that used to hang free are now carried by track plates on all 4 tiers. Every tier uses the same short-finger clamp, released by a small servo motor. Pillowcases and hand towels slide into two left trays at different heights, along paths taken from a sliding simulation. Diapers are laid on a stack that lowers one piece at a time and is picked up from the back. Cables are tied along their whole length. The pillowcase is laid turned 90 degrees from version 4"
             }
           ]
         }
