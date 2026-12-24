@@ -279,6 +279,17 @@
               "mass": "About 86 kg (calculated from the model, not weighed yet)",
               "cost": "Not priced yet (parts list ready: 311 items, 2,480 pieces)",
               "change": "The push bar ends that used to hang free are now carried by track plates on all 4 tiers. Every tier uses the same short-finger clamp, released by a small servo motor. Pillowcases and hand towels slide into two left trays at different heights, along paths taken from a sliding simulation. Diapers are laid on a stack that lowers one piece at a time and is picked up from the back. Cables are tied along their whole length. The pillowcase is laid turned 90 degrees from V4"
+            },
+            {
+              "id": "r6",
+              "label": "V6",
+              "date": "24 Dec 2026",
+              "model": "models/white_zone_r6.glb",
+              "anim": "anim/white_zone_r6.json",
+              "size": "1,185 × 1,270 × 939 mm (including leveling feet; frame 1,165 × 1,250 mm)",
+              "mass": "About 85 kg (calculated from the model, not weighed yet)",
+              "cost": "Not priced yet (parts list ready: 306 items, 2,508 pieces)",
+              "change": "The diaper tray that moved up and down is gone, along with its stepper motor, lead screw, and rail. The last fold now lands on a plate under tier 4 that tilts down at the back, and the diaper slides into a fixed rear tray, along a path taken from a sliding simulation. One servo motor drives the plate. The machine height is unchanged, so the stack sits about 3–22 cm above the floor and 21 cm in from the back of the frame. The folding tiers, clamps, and both left trays are the same as V5"
             }
           ]
         }
