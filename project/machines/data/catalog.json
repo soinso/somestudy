@@ -136,27 +136,17 @@
       "designs": [
         {
           "id": "x2",
-          "title": "x2",
+          "title": "flip-plate",
           "versions": [
             {
-              "id": "x2",
-              "label": "X2 original",
-              "date": "18 Nov 2026",
-              "model": "models/x2_multi.glb",
-              "size": "1,517 × 1,450 × 1,000 mm (exceeds T1, must stand on the floor)",
-              "mass": "138.5 kg (exceeds T2)",
-              "cost": "No longer used in the proposal (replaced by X2 flip-plate)",
-              "change": "First version. Four folding stations with air jets and roller pairs on two conveyor sections (Y and X)"
-            },
-            {
               "id": "x2f",
-              "label": "X2 flip-plate",
+              "label": "Version 1",
               "date": "19 Nov 2026",
               "model": "models/x2_flip.glb",
               "size": "1,473 × 2,016 × 1,510 mm (height includes the comb cover; the machine body is 850 mm tall)",
               "mass": "107.6 kg",
               "cost": "150,000 baht (built by the project team)",
-              "change": "Replaces the four air-jet and roller-pair folding stations with narrow belts and flip combs, based on a blanket-folding machine seen in a video clip. No air pump"
+              "change": "Replaces the four air-jet and roller-pair folding stations of four story version 0 with narrow belts and flip combs, based on a blanket-folding machine seen in a video clip. No air pump"
             }
           ]
         },
@@ -226,6 +216,16 @@
           "title": "four story",
           "versions": [
             {
+              "id": "r0",
+              "label": "Version 0",
+              "date": "18 Nov 2026",
+              "model": "models/x2_multi.glb",
+              "size": "1,517 × 1,450 × 1,000 mm (exceeds T1, must stand on the floor)",
+              "mass": "138.5 kg (exceeds T2)",
+              "cost": "No longer used in the proposal (replaced by flip-plate)",
+              "change": "First version. Four folding stations with air jets and roller pairs on two conveyor sections (Y and X)"
+            },
+            {
               "id": "r1",
               "label": "Version 1",
               "date": "4 Dec 2026",
@@ -234,7 +234,7 @@
               "size": "1,000 × 1,000 × 977 mm",
               "mass": "About 43 kg",
               "cost": "Real machine 14,633 baht (excluding ACP sheets) · Prototype 9,990 baht (wood frame) or 11,730 baht (aluminum frame)",
-              "change": "First version. A diagonal push bar presses the fabric into a slot, and a roller pair pulls it down a chute to the next tier. Folds diapers, pillowcases, and hand towels"
+              "change": "First four-tier version. A diagonal push bar presses the fabric into a slot, and a roller pair pulls it down a chute to the next tier. Folds diapers, pillowcases, and hand towels"
             },
             {
               "id": "r2",
