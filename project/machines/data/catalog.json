@@ -208,6 +208,17 @@
               "mass": "28.7 kg (excluding wiring)",
               "cost": "Not priced for this version yet (V1: 65,000 baht)",
               "change": "Fixes the problem points of V3: the deck is 40 mm higher so that all 4 stacking bins hold a full 10 pieces; the hinge axes of the halves and plates sit 8–15 mm above the deck so that the gap under each flipped plate suits the fabric thickness at every fold (using the diaper thickness measured on site); the bag exit door is now hinged on the left and wide enough for the bag; and plate 2 flips faster, in 0.85 seconds. Animated for all 4 fabrics"
+            },
+            {
+              "id": "x1two5",
+              "label": "V5",
+              "date": "24 Dec 2026",
+              "model": "models/x1_two_half_v5.glb",
+              "anim": "anim/x1_two_half_v5.json",
+              "size": "1,000 × 998 × 387 mm (deck at 340 mm; up to 870 mm tall while a half is upright)",
+              "mass": "About 34 kg (calculated from the model, not weighed yet)",
+              "cost": "Not priced yet (parts list ready: 259 items, 1,527 pieces)",
+              "change": "Details V2 (large diaper, hand towel, and large pillowcase, ending at the same corners) as the real machine: every part has its mounts and fasteners, and all electrical parts, wiring, and cable clips are modeled. Three supports carry both halves, every folding plate is held at both ends with its servo motor on the fold line, and chains with braked stepper motors turn the halves. New exit flaps and three fixed trays follow a sliding simulation for all 10 pieces. The clear guard walls are gone, and the machine starts with two buttons pressed by both hands. Animated for all 3 fabrics"
             }
           ]
         },
